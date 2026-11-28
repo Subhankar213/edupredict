@@ -1,0 +1,44 @@
+{
+  "selected_model": "Linear Regression",
+  "metrics": {
+    "Linear Regression": {
+      "MAE": 0.7462407529568896,
+      "RMSE": 1.154735828663424,
+      "R2": 0.863263569485066
+    },
+    "Decision Tree": {
+      "MAE": 0.8146303696303695,
+      "RMSE": 1.432320522845374,
+      "R2": 0.7896224536129441
+    },
+    "Random Forest": {
+      "MAE": 0.7988254446941948,
+      "RMSE": 1.3097847837411905,
+      "R2": 0.824078533061896
+    }
+  },
+  "feature_importance": {
+    "studytime": 0.09267361942493053,
+    "failures": 0.09081226712432677,
+    "absences": 0.11777956316678351,
+    "G1": 0.4843938781103373,
+    "G2": 2.5112780960666976
+  },
+  "features": [
+    "studytime",
+    "failures",
+    "absences",
+    "G1",
+    "G2"
+  ],
+  "target": "G3",
+  "dataset": {
+    "source": "UCI Machine Learning Repository \u2014 Student Performance (ID 320)",
+    "url": "https://archive.ics.uci.edu/dataset/320/student-performance",
+    "file": "data/student-por.csv",
+    "subject": "Portuguese",
+    "records": 649,
+    "train_records": 519,
+    "test_records": 130
+  }
+}
