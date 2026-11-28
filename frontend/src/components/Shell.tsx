@@ -1,13 +1,17 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BarChart3, BookOpenCheck, BrainCircuit, LayoutDashboard, Info, Menu, Upload, X } from "lucide-react";
+import { BarChart3, BookOpenCheck, BrainCircuit, LayoutDashboard, Info, Menu, Upload, X, FileBarChart } from "lucide-react";
 import { useState } from "react";
 
 const links = [
-  ["/", "Dashboard", LayoutDashboard], ["/predict", "Predict", BrainCircuit],
-  ["/upload", "Upload Dataset", Upload], ["/analytics", "Analytics", BarChart3],
-  ["/model", "Model Insights", BookOpenCheck], ["/about", "About", Info],
+  ["/", "Dashboard", LayoutDashboard],
+  ["/upload", "Upload Dataset", Upload],
+  ["/results", "Analysis Results", FileBarChart],
+  ["/predict", "Predict Performance", BrainCircuit],
+  ["/analytics", "Analytics", BarChart3],
+  ["/model", "Model Insights", BookOpenCheck],
+  ["/about", "About Project", Info],
 ] as const;
 
 export default function Shell({children}: {children: React.ReactNode}) {
